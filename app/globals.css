@@ -1,0 +1,30 @@
+:root {
+  --primary-color: #0d6efd;
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.transition-all { transition: var(--transition); }
+
+.hover-bg:hover {
+  background-color: rgba(13, 110, 253, 0.08);
+  color: var(--primary-color) !important;
+}
+
+.shadow-primary {
+  box-shadow: 0 10px 15px -3px rgba(13, 110, 253, 0.2);
+}
+
+.nav-link.active {
+  background-color: var(--primary-color) !important;
+  color: white !important;
+}
+
+.card {
+  transition: var(--transition);
+}
+
+/* Scrollbar Style */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-thumb { background: #ccc; border-radius: 10px; }
+
+.x-small { font-size: 0.75rem; font-family: monospace; }
